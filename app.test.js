@@ -1,6 +1,6 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
-const { createServer } = require("../app");
+const { createServer } = require("./app");
 
 test("home page returns the demo message", async () => {
   const server = createServer();
